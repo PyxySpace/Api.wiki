@@ -2,16 +2,16 @@
 
 ## GetAllUsers
 
-https://us-central1-pyxy-f84e8.cloudfunctions.net/api/users/
+https://api.pyxy.space/v1/users
 
 ## GetOneUser
 
-https://us-central1-pyxy-f84e8.cloudfunctions.net/api/users/%Id
+https://api.pyxy.space/v1/%Id
 
 ## UpdateUser
 
-https://us-central1-pyxy-f84e8.cloudfunctions.net/api/users/%Id/update
+https://api.pyxy.space/v1/%Id/update
 
 ## DeleteUser
 
-https://us-central1-pyxy-f84e8.cloudfunctions.net/api/users/%Id/delete
+https://api.pyxy.space/v1/%Id/delete
