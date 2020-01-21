@@ -1,7 +1,5 @@
 # Activities
 
-# Lists
-
 ## Base URL (All Activities)
 
 ### 
