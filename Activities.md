@@ -1,6 +1,6 @@
 # Activities
 
-## ![GET](https://github.com/PyxyApp/api/blob/master/img/GET.png =100x50) Read
+[GET](#){.btn .btn-success}
 
 ```
 https://api.pyxy.space/v1/activities
